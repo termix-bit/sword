@@ -38,7 +38,7 @@ Sword is developed as a family of separate security tools, each designed for a d
 |---|---|---|
 | **Sword Termux** | Android / Termux | Beta |
 | **Sword Android** | Android 8.0+ | v1.0.0 Released |
-| **Sword Linux** | Linux | In Development |
+| **Sword Linux** | Linux | Beta Released |
 
 ### Sword Android
 
@@ -55,9 +55,15 @@ A standalone native Android security application built with Kotlin and Jetpack C
 
 ### Sword Linux
 
-A separate Linux edition designed to bring additional security capabilities to desktop and server environments.
+The Linux version of Sword is now available in Beta.
 
-[View Sword Linux Project](https://github.com/termix-bit)
+Sword Linux is maintained in a separate repository and provides Linux-specific features, including network diagnostics, system inspection, Bluetooth diagnostics, and Persian language support.
+
+Repository: https://github.com/termix-bit/sword-linux
+
+Sword Linux is developed independently from the original Termux version.
+
+[View Sword Linux Project](https://github.com/termix-bit/sword-linux)
 
 ---
 
